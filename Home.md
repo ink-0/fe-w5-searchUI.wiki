@@ -38,4 +38,18 @@ fetch('https://jsonplaceholder.typicode.com/todos/1')
   })
 
 
+const data = [1,2,3,4,5];
+
+function foo() {
+ for (let v of data) {
+    new Promise( (resolve) => {
+        setTimeout(()=> {
+           resolve(v);
+        }, 2000);
+   }).then( (result) => console.log(result));
+ }
+}
+
+
+
 
