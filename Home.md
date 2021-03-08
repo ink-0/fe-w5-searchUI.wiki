@@ -15,7 +15,7 @@ Welcome to the fe-w5-searchUI wiki!
 
 3. 검색어 추천 
   * 서버에서 데이터 가져오기 
-  * 1초 이상 글자를 입력하지 않는 조건 추가
+  * 1초 이상 글자를 입력하지 않는 조건 추가 (스로틀)
   * 글자 추가/삭제 시 모두 완성 
 
 4. UI
@@ -26,29 +26,7 @@ Welcome to the fe-w5-searchUI wiki!
 
 5. 최근 검색한 키워드 노출 
 
-fetch('https://jsonplaceholder.typicode.com/todos/1')
-  .then(response => response.json())
-  .then( (json)=> {
-    setTimeout(() => {
-      console.log(json);
-      setTimeout( () => {
-        console.log(json.title);
-      },2000);
-    },1000);
-  })
 
-
-const data = [1,2,3,4,5];
-
-function foo() {
- for (let v of data) {
-    new Promise( (resolve) => {
-        setTimeout(()=> {
-           resolve(v);
-        }, 2000);
-   }).then( (result) => console.log(result));
- }
-}
 
 
 
