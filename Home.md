@@ -26,4 +26,16 @@ Welcome to the fe-w5-searchUI wiki!
 
 5. 최근 검색한 키워드 노출 
 
+fetch('https://jsonplaceholder.typicode.com/todos/1')
+  .then(response => response.json())
+  .then( (json)=> {
+    setTimeout(() => {
+      console.log(json);
+      setTimeout( () => {
+        console.log(json.title);
+      },2000);
+    },1000);
+  })
+
+
 
