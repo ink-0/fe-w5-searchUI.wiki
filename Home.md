@@ -1,6 +1,6 @@
 Welcome to the fe-w5-searchUI wiki!
 # To do list 
-
+- [ ]  search bar 뼈대 및 CSS 구현 
 > 1. 이전 코드 불러오기 (환경 세팅)
 
   -[] 라우터 폴더 만들기
