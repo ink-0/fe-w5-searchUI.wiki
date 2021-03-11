@@ -3,15 +3,15 @@ Welcome to the fe-w5-searchUI wiki!
 
 1. 환경 세팅
 
-  - [ ] 라우터 폴더 만들기
-  - [ ] 서버 폴더 구조 정리
+  - [x] 라우터 폴더 만들기
+  - [x] 서버 폴더 구조 정리
 
 
 
 2. 인기 검색어 rolling
 
   - [ ] div html 생성 ( 미리 생성할지 / JS에서 넣을지 고민중 )
-  - [ ] json data 불러오기 
+  - [x] json data 불러오기 
   - [ ] JS rolling 기능 구현 
 
 
@@ -32,9 +32,9 @@ Welcome to the fe-w5-searchUI wiki!
 
 
 공부 및 [블로그](https://rrecoder.tistory.com/category/JavaScript) 정리 
-  - [ ] async await
-  - [ ] prototype 과 생성자 함수를 통한 상속 
-  - [ ] call 과 bind
+  - [x] async await
+  - [x] prototype 과 생성자 함수를 통한 상속 
+  - [x] call 과 bind
 
 
 
