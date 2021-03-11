@@ -6,6 +6,8 @@ Welcome to the fe-w5-searchUI wiki!
   - [ ] 라우터 폴더 만들기
   - [ ] 서버 폴더 구조 정리
 
+
+
 2. 인기 검색어 rolling
 
   - [ ] div html 생성 ( 미리 생성할지 / JS에서 넣을지 고민중 )
