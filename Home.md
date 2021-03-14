@@ -14,13 +14,13 @@ Welcome to the fe-w5-searchUI wiki!
 
 2. 인기 검색어 rolling
 
-  - [ ] div html 생성 ( 미리 생성할지 / JS에서 넣을지 고민중 )
+  - [x] div html 생성 ( 미리 생성할지 / JS에서 넣을지 고민중 )
   - [x] json data 불러오기 
-  - [ ] JS rolling 기능 구현 
+  - [x] JS rolling 기능 구현 
 
 ***
 3. 검색창 인기키워드 top10 노출
-  - [ ] 검색창 클릭 시 인기키워드 top10 노출 ( display:none 삭제)
+  - [x] 검색창 클릭 시 인기키워드 top10 노출 ( display:none 삭제)
   - [ ] 검색창 입력 시 인기키워드 top10 감추기( display:none 추가)
 
 ***
